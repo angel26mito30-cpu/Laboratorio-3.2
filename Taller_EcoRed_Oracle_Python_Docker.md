@@ -282,6 +282,7 @@ JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
 
 Detén el backend con `Ctrl+C`.
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/41ff74aa-26b3-40e0-a60b-29a1bd180111" />
 
 ## Fase 5. Construir y ejecutar el contenedor Docker
 
