@@ -264,6 +264,7 @@ Pulsa **Guardar publicación**.
 ### Paso 4.5. Verificar la información en Oracle
 
 En Database Actions, ingresa con ECORED y ejecuta:
+<img width="1600" height="760" alt="image" src="https://github.com/user-attachments/assets/75235f04-d675-473c-930e-9b45f533516b" />
 
 ```sql
 SELECT * FROM empresas;
@@ -271,6 +272,7 @@ SELECT * FROM materiales;
 ```
 
 Comprueba la relación entre ambas tablas:
+<img width="1600" height="775" alt="image" src="https://github.com/user-attachments/assets/901f1f50-c83f-470e-a30b-2e6b9129f6ea" />
 
 ```sql
 SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
