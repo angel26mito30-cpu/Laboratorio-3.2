@@ -92,6 +92,7 @@ SELECT USER FROM DUAL;
 
 El resultado debe ser `ECORED`. No continúes si aparece `ADMIN`.
 <img width="1600" height="760" alt="image" src="https://github.com/user-attachments/assets/adc6b7ed-35e0-4a98-b3a0-d23c0d8ab260" />
+<img width="1600" height="772" alt="image" src="https://github.com/user-attachments/assets/3083b492-9e92-40dc-8252-54f0f78ce021" />
 
 ### Paso 1.6. Crear las tablas del modelo relacional
 
