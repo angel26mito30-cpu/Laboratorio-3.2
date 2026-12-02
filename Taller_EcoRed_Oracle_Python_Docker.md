@@ -5,6 +5,7 @@
 <img width="596" height="335" alt="image" src="https://github.com/user-attachments/assets/81c05566-e194-4b17-85a2-442086d700bf" />
 
 ## Objetivo
+<img width="1498" height="807" alt="image" src="https://github.com/user-attachments/assets/51bc47fc-7303-4495-999f-34d2f909a711" />
 
 Registrar y consultar empresas y materiales desde una aplicación web conectada a Oracle Autonomous Database, probarla desde VS Code y ejecutarla en Docker Desktop.
 
