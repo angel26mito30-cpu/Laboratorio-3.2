@@ -306,6 +306,7 @@ CMD ["python", "app.py"]
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
+<img width="1223" height="864" alt="image" src="https://github.com/user-attachments/assets/6e570c9f-1655-41d3-95cd-a6c8b39714b4" />
 
 ```powershell
 docker build -t ecored-oracle:v1 .
