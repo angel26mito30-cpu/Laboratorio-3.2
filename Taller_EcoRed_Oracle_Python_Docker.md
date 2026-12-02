@@ -316,6 +316,7 @@ docker images
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
+<img width="1846" height="988" alt="image" src="https://github.com/user-attachments/assets/26036f3a-8e45-433e-9a97-f127dce67f93" />
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
